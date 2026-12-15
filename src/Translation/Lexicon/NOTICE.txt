@@ -1,0 +1,13 @@
+Swedish-English sense hints for Margin
+
+Source: English Wiktionary contributors, Swedish entries, via Kaikki.org
+https://en.wiktionary.org/wiki/Category:Swedish_lemmas
+https://kaikki.org/dictionary/Swedish/
+Snapshot: English Wiktionary dump of 2026-10-01.
+Extraction: Wiktextract / Tatu Ylönen.
+Adaptation: Margin selects multiword entries, ambiguous nouns and family
+relationships. It indexes inflected forms, labels possessives, and filters
+function-word homographs before compressing the selected glosses.
+The adapted glossary is licensed under Creative Commons Attribution-
+ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/
+See tools/build/SwedishGlossary.py to reproduce the adaptation.

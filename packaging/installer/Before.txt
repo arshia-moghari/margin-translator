@@ -1,0 +1,15 @@
+Margin  |  Live translation for Windows
+
+Setup installs Margin for this Windows account. It adds a Start menu shortcut and an entry in Installed apps. You can also choose a desktop shortcut. Close Margin before updating.
+
+Screen translation
+Text recognition runs on this PC. If you choose a cloud model, recognized text and context go to that service.
+
+Offline translation
+The local engine is included. In Settings > Screen translation > Translation model, choose an On device model and click Download. You need internet for the download and enough disk space for the model. Once ready, you can translate offline without an API key.
+
+Voice captions
+Starting captions streams audio from the selected app to OpenAI. A browser can include other tabs. Online use can cost money. Only share content you have permission to send.
+
+Your choices
+Setup does not start translation, download translation models or request an API key. Margin uses the same preferences and Windows Credential Manager entries as the portable app. Uninstalling keeps these and your downloaded models for future use. See PRIVACY.md in the installation folder for data flows and removal instructions.

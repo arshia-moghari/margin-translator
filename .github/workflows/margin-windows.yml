@@ -1,0 +1,69 @@
+name: Margin Windows x64 (unsigned)
+
+"on":
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  installer:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+      DOTNET_NOLOGO: '1'
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '10.0.404'
+
+      - name: Build fixture projects
+        run: |
+          dotnet --info
+          foreach ($project in @(
+            'tests/Translation/Translation.Checks.csproj'
+            'tests/Capture/Capture.Checks.csproj'
+            'verification/v1/Verify.csproj'
+          )) {
+            dotnet build $project -c Release -m:1 --disable-build-servers
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+
+      - name: Test translation with simulated responses
+        run: dotnet run --project tests/Translation/Translation.Checks.csproj -c Release --no-build
+
+      - name: Test OCR on synthetic text
+        run: dotnet run --project tests/Capture/Capture.Checks.csproj -c Release --no-build
+
+      - name: Replay translation changes and cancellation
+        run: dotnet run --project verification/v1/Verify.csproj -c Release --no-build -- --replay
+
+      - name: Build and inspect the self-contained Windows payload
+        run: ./tools/build/Publish-Portable.ps1 -UseSystemVcRuntime
+
+      - name: Build the unsigned installer from pinned tools
+        if: github.event_name == 'workflow_dispatch'
+        run: ./tools/build/Build-HostedInstaller.ps1
+
+      - name: Keep only Setup and its SHA-256 for review
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Margin-1.10.1-unsigned-win-x64
+          path: |
+            dist/Margin-1.10.1-Setup-win-x64.exe
+            dist/Margin-1.10.1-Setup-win-x64.exe.sha256
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

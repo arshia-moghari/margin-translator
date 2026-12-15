@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Margin</AssemblyName>
+    <RootNamespace>Margin.Desktop</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>../../packaging/Assets/Margin.ico</ApplicationIcon>
+    <ApplicationManifest>../../packaging/app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Capture/Capture.csproj" />
+    <ProjectReference Include="../Translation/Translation.csproj" />
+    <ProjectReference Include="../Voice/Voice.csproj" />
+    <Page Include="../Desktop/Views/CaptionServiceEditor.xaml" Link="Views/CaptionServiceEditor.xaml" />
+    <Page Include="../Desktop/Views/VoicePanel.xaml" Link="Views/VoicePanel.xaml" />
+    <Page Include="../Desktop/Views/LocalModelCard.xaml" Link="Views/LocalModelCard.xaml" />
+    <ApplicationDefinition Include="../Desktop/App.xaml" Link="App.xaml" />
+    <Compile Include="../Desktop/**/*.cs" Exclude="../Desktop/bin/**;../Desktop/obj/**;../Desktop/Themes/Palette.cs" LinkBase="." />
+    <Page Include="../Desktop/Themes/Controls.xaml" Link="Themes/Controls.xaml" />
+    <Page Include="../Desktop/Views/OverlayWindow.xaml" Link="Views/OverlayWindow.xaml" />
+    <Page Include="../Desktop/Views/OverlayAppearanceEditor.xaml" Link="Views/OverlayAppearanceEditor.xaml" />
+  </ItemGroup>
+</Project>

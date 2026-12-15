@@ -1,0 +1,54 @@
+Margin uses Windows Graphics Capture and local optical character recognition.
+
+The self-contained Windows x64 build includes the .NET runtime and Windows
+Desktop runtime. See the accompanying runtime licenses and notices, including
+those for System.Numerics.Tensors and Microsoft.Extensions.
+Microsoft.Windows.SDK.NET.Ref includes Windows SDK projections.
+https://aka.ms/WinSDKLicenseURL
+
+The installed edition requires the system Microsoft Visual C++ x64 runtime.
+Portable copies may include the runtime under Microsoft's license terms.
+https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+NAudio.Core and NAudio.Wasapi use the MIT license. See Licenses/NAudio.txt.
+The adapted Swedish-English glossary uses CC BY-SA 4.0. See Lexicon/NOTICE.txt.
+
+TesseractOCR (Apache License 2.0)
+Copyright 2012-2021 Charles Weld and 2021-2023 Kees van Spelde.
+Tesseract and the English and Swedish tessdata_fast model files are covered by
+the Apache License 2.0. See Models/LICENSE and Models/ORIGIN.txt.
+https://github.com/Sicos1977/TesseractOCR
+https://github.com/tesseract-ocr/tesseract
+
+The Leptonica image processing library is distributed with TesseractOCR.
+https://github.com/DanBloomberg/leptonica
+This software is based in part on the work of the Independent JPEG Group.
+For GIFLIB, libjpeg-turbo, IJG, libpng, libtiff and zlib see Licenses.
+The Windows installer is built with Inno Setup (https://jrsoftware.org/).
+
+Microsoft.Extensions.Logging.Abstractions and
+Microsoft.Extensions.DependencyInjection.Abstractions (MIT license)
+Copyright (c) Microsoft Corporation. All rights reserved.
+Vortice.Windows and Vortice.Mathematics (MIT license)
+Copyright (c) Amer Koleci and Contributors.
+SharpGen.Runtime and SharpGen.Runtime.COM (MIT license)
+Copyright (c) 2010-2017 Alexandre Mutel, 2017-2023 Jeremy Koritzinsky,
+2023-2024 Amer Koleci.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

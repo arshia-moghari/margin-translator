@@ -1,0 +1,1 @@
+<Solution><Project Path="src/Contracts/Contracts.csproj" /><Project Path="src/Capture/Capture.csproj" /><Project Path="src/Translation/Translation.csproj" /><Project Path="src/Voice/Voice.csproj" /><Project Path="src/Desktop/Desktop.csproj" /></Solution>

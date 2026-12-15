@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Margin.EndToEnd</AssemblyName>
+    <ApplicationManifest>../../packaging/app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="neutral/**/*.cs" />
+    <ProjectReference Include="../../src/Classic/Classic.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Margin</AssemblyName>
+    <RootNamespace>Margin.Desktop</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>../../packaging/Assets/Margin.ico</ApplicationIcon>
+    <ApplicationManifest>../../packaging/app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Capture/Capture.csproj" />
+    <ProjectReference Include="../Translation/Translation.csproj" />
+    <ProjectReference Include="../Voice/Voice.csproj" />
+  </ItemGroup>
+</Project>

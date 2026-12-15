@@ -1,0 +1,63 @@
+<Window x:Class="Margin.Desktop.Views.OverlayWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Margin translation" WindowStyle="None" ResizeMode="NoResize" ShowActivated="False" Focusable="False"
+    ShowInTaskbar="False" Topmost="True" AllowsTransparency="True" Background="#01000000" Width="4" Height="4" Left="-32000" Top="-32000"
+    FontFamily="Segoe UI Variable Text, Segoe UI" UseLayoutRounding="True">
+    <Border x:Name="Surface" CornerRadius="12" BorderThickness="1">
+        <Grid>
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+            <Border x:Name="Header" Padding="12,7,12,6" BorderThickness="0,0,0,1" Background="Transparent"
+                    Cursor="SizeAll" ToolTip="Drag to move the translation window">
+                <DockPanel LastChildFill="True">
+                    <Button x:Name="TranslationToggle" DockPanel.Dock="Right" Click="ToggleTranslationClicked" Visibility="Collapsed"
+                            Style="{DynamicResource MarginButton}" Focusable="False" FontSize="12" MinHeight="0" Padding="7,2"
+                            Margin="5,0,0,0" AutomationProperties.AutomationId="ToggleScreenTranslation">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <Path x:Name="StopGlyph" Data="M0,1 Q0,0 1,0 H7 Q8,0 8,1 V7 Q8,8 7,8 H1 Q0,8 0,7 Z"
+                                  VerticalAlignment="Center" Fill="{Binding Foreground, ElementName=TranslationToggle}"/>
+                            <Path x:Name="StartGlyph" Data="M0,0 L8,5 L0,10 Z" Visibility="Collapsed"
+                                  VerticalAlignment="Center" Fill="{Binding Foreground, ElementName=TranslationToggle}"/>
+                            <TextBlock x:Name="ToggleLabel" Margin="5,0,0,0" Text="Stop"/>
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="ClearHistory" DockPanel.Dock="Right" Click="ClearClicked" Visibility="Collapsed"
+                        Cursor="Hand" Focusable="False" Style="{DynamicResource MarginButton}" FontSize="12" MinHeight="0"
+                        Padding="6,2" Margin="5,0,0,0" ToolTip="Clear history and translate the current screen again"
+                        AutomationProperties.Name="Clear history and retranslate the current screen">
+                        <Grid>
+                            <TextBlock x:Name="ClearLabel" Text="Clear"/>
+                            <Path x:Name="ClearGlyph" Visibility="Collapsed" Data="M0,2 H10 M3,2 V0 H7 V2 M1,4 L2,11 H8 L9,4 M4,5 V9 M6,5 V9"
+                                  Stroke="{Binding Foreground, ElementName=ClearHistory}" StrokeLineJoin="Round" StrokeThickness="1.2"/>
+                        </Grid>
+                    </Button>
+                    <TextBlock x:Name="DragGrip" Text="⠿" Margin="0,0,8,0" DockPanel.Dock="Left" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="BrandLabel" Text="Margin" FontWeight="SemiBold" FontSize="13" Margin="0,0,12,0" DockPanel.Dock="Left"/>
+                    <Grid>
+                        <TextBlock x:Name="Indicator" TextAlignment="Right" FontSize="12"
+                            TextTrimming="CharacterEllipsis" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite"/>
+                        <Button x:Name="FollowSource" Content="Follow source" AutomationProperties.Name="Resume following source"
+                            Style="{DynamicResource MarginButton}" HorizontalAlignment="Right" FontSize="12" MinHeight="0"
+                            Padding="5,0" Focusable="False" Visibility="Collapsed" Click="ResumeFollowing"/>
+                    </Grid>
+                </DockPanel>
+            </Border>
+            <Grid Grid.Row="1" x:Name="Body" Margin="16,12,16,8">
+                <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                <ScrollViewer x:Name="Reader" Style="{DynamicResource MarginVerticalReader}" VerticalScrollBarVisibility="Visible" Focusable="False"
+                              AutomationProperties.Name="Translation text">
+                    <StackPanel x:Name="Lines"/>
+                </ScrollViewer>
+                <TextBlock x:Name="EmptyMessage" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"
+                    ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" FontSize="14" AutomationProperties.LiveSetting="Polite"/>
+                <TextBlock x:Name="WordHint" Grid.Row="2" Visibility="Collapsed" TextWrapping="Wrap" FontWeight="SemiBold"
+                           Margin="0,3" AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="Word lookup"/>
+                <TextBlock x:Name="SessionNotice" Grid.Row="1" Visibility="Collapsed" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"
+                    ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" Margin="0,3,0,0" FontSize="12"
+                    AutomationProperties.LiveSetting="Polite" AutomationProperties.AutomationId="TranslationStatus"/>
+            </Grid>
+            <Path Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,4,4"
+                  Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Window}}"
+                  Data="M 0,9 L 9,0 M 5,9 L 9,5" Opacity=".7" IsHitTestVisible="False"/>
+        </Grid>
+    </Border>
+</Window>

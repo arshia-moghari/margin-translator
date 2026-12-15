@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Margin.EndToEnd</AssemblyName>
+    <ApplicationManifest>../../packaging/app.manifest</ApplicationManifest>
+    <PortableDir Condition="'$(PortableDir)' == ''">../../output/signpath-v1/review/unpacked</PortableDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Voice" HintPath="$(PortableDir)/Voice.dll" />
+    <Reference Include="Margin" HintPath="$(PortableDir)/Margin.dll" />
+    <Reference Include="Contracts" HintPath="$(PortableDir)/Contracts.dll" />
+    <Reference Include="Translation" HintPath="$(PortableDir)/Translation.dll" />
+    <Reference Include="Capture" HintPath="$(PortableDir)/Capture.dll" />
+  </ItemGroup>
+</Project>

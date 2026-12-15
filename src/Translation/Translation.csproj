@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup>
+  <ProjectReference Include="../Contracts/Contracts.csproj" />
+  <InternalsVisibleTo Include="Translation.Checks" />
+  <InternalsVisibleTo Include="Interface.Checks" />
+  <EmbeddedResource Include="Lexicon/sv-en.tsv.gz" LogicalName="Margin.SwedishGlossary" />
+  <None Update="Lexicon/NOTICE.txt" CopyToOutputDirectory="PreserveNewest" />
+</ItemGroup></Project>

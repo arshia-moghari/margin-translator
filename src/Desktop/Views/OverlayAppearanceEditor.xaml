@@ -1,0 +1,66 @@
+<UserControl x:Class="Margin.Desktop.Views.OverlayAppearanceEditor"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:Margin.Desktop.Views">
+    <StackPanel>
+        <CheckBox x:Name="ShareOverlay" Content="Show translation when sharing the entire screen"
+            Foreground="{DynamicResource Ink}" Cursor="Hand" Margin="0,6,0,4"
+            Style="{DynamicResource SettingToggle}" AutomationProperties.HelpText="Viewers can see the translation on a shared display. For the best OCR, place it beside the source.">
+            <CheckBox.ToolTip><ToolTip Style="{DynamicResource MarginToolTip}" Content="{Binding PlacementTarget.(AutomationProperties.HelpText), RelativeSource={RelativeSource Self}}"/></CheckBox.ToolTip>
+        </CheckBox>
+        <CheckBox x:Name="ReplacePage" Content="Replace translations when the source changes"
+            Foreground="{DynamicResource Ink}" Cursor="Hand" Margin="0,2,0,6"
+            Style="{DynamicResource SettingToggle}" AutomationProperties.HelpText="Turn off to append new translations and keep earlier text until you clear it.">
+            <CheckBox.ToolTip><ToolTip Style="{DynamicResource MarginToolTip}" Content="{Binding PlacementTarget.(AutomationProperties.HelpText), RelativeSource={RelativeSource Self}}"/></CheckBox.ToolTip>
+        </CheckBox>
+        <StackPanel x:Name="CaptionFields" Visibility="Collapsed" Margin="0,6,0,9">
+            <Label Content="Caption _display" Target="{Binding ElementName=CaptionMode}" Foreground="{DynamicResource Ink}"/>
+            <local:LanguageComboBox x:Name="CaptionMode" Style="{DynamicResource MarginCombo}"
+                AutomationProperties.Name="Caption display" AutomationProperties.AutomationId="CaptionDisplayMode"/>
+            <TextBlock x:Name="CaptionHelp" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12" Margin="0,4"/>
+        </StackPanel>
+        <StackPanel x:Name="HoverFields" Margin="0,6,0,9">
+            <Label Content="Source hover" Target="{Binding ElementName=HoverMode}" Foreground="{DynamicResource Ink}"/>
+            <local:LanguageComboBox x:Name="HoverMode" Style="{DynamicResource MarginCombo}" AutomationProperties.Name="Source hover highlighting"/>
+            <TextBlock x:Name="HoverHelp" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12" Margin="0,4"/>
+        </StackPanel>
+    <Expander x:Name="AppearanceGroup" Header="Translation appearance" Style="{DynamicResource AppearanceSection}" Foreground="{DynamicResource Ink}" AutomationProperties.AutomationId="TranslationAppearance">
+        <Grid Margin="6,8,6,6">
+            <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="12"/><ColumnDefinition/></Grid.ColumnDefinitions>
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+            <StackPanel>
+                <Label Target="{Binding ElementName=Typeface}" Content="_Font" Foreground="{DynamicResource Ink}"/>
+                <local:LanguageComboBox x:Name="Typeface" Style="{DynamicResource MarginCombo}" AutomationProperties.Name="Translation font"/>
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+                <Label Target="{Binding ElementName=TextSize}" Content="Font _size" Foreground="{DynamicResource Ink}"/>
+                <local:LanguageComboBox x:Name="TextSize" Style="{DynamicResource MarginCombo}" AutomationProperties.Name="Translation font size" AutomationProperties.AutomationId="TranslationFontSize"/>
+            </StackPanel>
+            <StackPanel Grid.Row="1">
+                <Label Target="{Binding ElementName=TextColor}" Content="Text color" Foreground="{DynamicResource Ink}"/>
+                <local:LanguageComboBox x:Name="TextColor" Style="{DynamicResource MarginCombo}" AutomationProperties.Name="Text color"/>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Grid.Column="2">
+                <Label Target="{Binding ElementName=BackColor}" Content="Background color" Foreground="{DynamicResource Ink}"/>
+                <local:LanguageComboBox x:Name="BackColor" Style="{DynamicResource MarginCombo}" AutomationProperties.Name="Background color"/>
+            </StackPanel>
+            <StackPanel Grid.Row="2">
+                <Label Target="{Binding ElementName=Alignment}" Content="Text _alignment" Foreground="{DynamicResource Ink}"/>
+                <local:LanguageComboBox x:Name="Alignment" Style="{DynamicResource MarginCombo}" AutomationProperties.Name="Text alignment"/>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Grid.Column="2">
+                <Label Content="_Transparency" Target="{Binding ElementName=SurfaceTransparency}" Foreground="{DynamicResource Ink}"/>
+                <local:LanguageComboBox x:Name="SurfaceTransparency" Style="{DynamicResource MarginCombo}" SelectedValuePath="Percent"
+                    AutomationProperties.Name="Background transparency" AutomationProperties.AutomationId="ScreenTransparency"
+                    AutomationProperties.HelpText="Only the background changes. 0% is solid and 100% is fully transparent.">
+                    <local:LanguageComboBox.ToolTip>
+                        <ToolTip Style="{DynamicResource MarginToolTip}" Content="{Binding PlacementTarget.(AutomationProperties.HelpText), RelativeSource={RelativeSource Self}}"/>
+                    </local:LanguageComboBox.ToolTip>
+                </local:LanguageComboBox>
+            </StackPanel>
+            <Button x:Name="PreviewButton" Grid.Row="3" Grid.ColumnSpan="3" HorizontalAlignment="Left"
+                    Style="{DynamicResource MarginButton}" Content="Preview overlay" Margin="0,8,0,0" Padding="12,6"
+                    AutomationProperties.AutomationId="PreviewOverlay"/>
+        </Grid>
+    </Expander>
+    </StackPanel>
+</UserControl>
