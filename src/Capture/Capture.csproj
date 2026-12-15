@@ -3,7 +3,7 @@
     <InternalsVisibleTo Include="Margin.EndToEnd" />
     <ProjectReference Include="../Contracts/Contracts.csproj" />
     <PackageReference Include="TesseractOCR" Version="5.5.2" GeneratePathProperty="true" />
-    <PackageReference Include="Vortice.Direct3D11" Version="3.8.3" />
+    <PackageReference Include="Vortice.Direct3D11" Version="3.9.0" />
     <None Update="Models/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
