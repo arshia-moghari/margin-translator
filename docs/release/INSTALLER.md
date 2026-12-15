@@ -1,5 +1,7 @@
 # Windows installer
 
+For installation and updates, see the [user guide](../GUIDE.md#install-or-update). The [public 1.10.1 installer](https://github.com/arshia-moghari/margin-translator/releases/tag/v1.10.1) was built by the [Windows workflow](https://github.com/arshia-moghari/margin-translator/actions/runs/49574838098). The following instructions are for maintainers.
+
 Use Windows 11 x64, PowerShell 7 x64, .NET SDK 10 and [Inno Setup 7](https://jrsoftware.org/inno-setup/downloads). Version 7.1.1 was used locally. Verify the compiler download [publisher signature](https://jrsoftware.org/inno-setup/downloads/verify) before use. Build unsigned artifacts only from reviewed local inputs in a fresh checkout.
 
 ## GitHub Actions
@@ -34,10 +36,10 @@ The script writes `dist/Margin-1.10.1-Setup-win-x64.exe` and its SHA-256 sidecar
 
 ## Local verification
 
-In a non-elevated disposable Windows profile, run `./verification/installer/Test-Installer.ps1 -Inventory <path-to-payload.csv>`. The test requires the original 1.10.0 installer in dist and refuses to run over existing registration or shortcuts.
+In a non-elevated disposable Windows profile, run `./verification/installer/Test-Installer.ps1 -Inventory <path-to-payload.csv>`. This maintainer test requires the original internal 1.10.0 installer in `dist`. It is unavailable from public releases. The script refuses to run over existing registration or shortcuts. If you lack the predecessor, record upgrade and rollback as untested.
 
 The test installs and removes the current installer, installs the predecessor, upgrades it, verifies the payload and shortcuts, tests six synthetic profiles using the installed assemblies, then removes it and reinstalls and removes the predecessor. It uses a temporary install path and test delegates for data and credentials. It does not launch a live service or alter existing credentials.
 
 For optional network checks, stage the engine with `tools/build/Stage-Engine.ps1` under `LocalEngine` beside each test binary. Run Translation.Checks with `--download-smoke` to translate a synthetic sentence and Interface.Checks with `--local-model-smoke` for cancel, resume and reopening. Each uses its own profile and downloads about 523 MB. Close test processes before removing test profiles.
 
-Before public release, inspect the wizard and launch the app from the standard installation directory on a separate clean machine. Include tests with missing runtime files, no stored credentials and a subsequent real release. Recheck [licensing](LICENSES.md) and [signing](SIGNING.md).
+For each new release candidate, inspect the wizard and launch the app from the standard installation directory on a separate clean machine. Include tests with missing runtime files, no stored credentials and a subsequent real release. Recheck [licensing](LICENSES.md) and [signing](SIGNING.md).

@@ -1,0 +1,27 @@
+name: Feature request
+description: Explain what you would like to do with Margin.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check existing issues first. Keep personal information, API keys and private media out of this public form.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the situation and what makes it difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: Give a concrete example of the result you would expect.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and constraints
+      description: Mention any workarounds, accessibility needs or privacy considerations.

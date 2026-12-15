@@ -1,6 +1,6 @@
 # Code signing policy
 
-Margin 1.10.1 is an unsigned build. The project has no SignPath sponsorship or approved signing workflow. A checksum alone cannot establish publisher identity. Follow Windows and organizational security policy if the app is blocked.
+The [public 1.10.1 installer](https://github.com/arshia-moghari/margin-translator/releases/tag/v1.10.1) is unsigned. The [Windows workflow](../../.github/workflows/margin-windows.yml) builds and checks release candidates with read-only repository access. The project has no SignPath sponsorship or approved signing workflow. A checksum alone cannot establish publisher identity. Follow Windows and organizational security policy if the app is blocked.
 
 ## Before applying
 

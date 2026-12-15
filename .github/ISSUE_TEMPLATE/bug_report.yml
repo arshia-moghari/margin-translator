@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible problem in Margin for Windows.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Use invented examples and remove keys, private paths, documents and meeting content.
+        [Report a possible vulnerability privately](https://github.com/arshia-moghari/margin-translator/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Margin version and Windows build
+      placeholder: "Margin 1.10.1, Windows 11 x64, Setup, 150% display scale"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature
+      options:
+        - Screen translation
+        - Voice captions
+        - Local models
+        - Installation or update
+        - Settings or accessibility
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Language pair, model or playback app
+      description: Include relevant settings only. Never include a key.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use a short synthetic example that others can try.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      description: Include any relevant error message with sensitive details removed.
+    validations:
+      required: true

@@ -1,6 +1,6 @@
 # Margin privacy guide
 
-This guide covers the portable and installed editions. You start screen translation and voice captions separately. Stop both sessions to stop both data flows. Choose an area and an app that contain only material you have permission to share. Check other browser tabs, notifications and meeting participants before you start.
+This guide covers the [installed edition](../GUIDE.md#install-or-update) and the separate portable build from source. You start screen translation and voice captions separately. Stop both sessions to stop both data flows. Choose an area and an app that contain only material you have permission to share. Check other browser tabs, notifications and meeting participants before you start.
 
 ## What goes where
 
@@ -19,7 +19,7 @@ Margin captures the screen and reads the selected area locally with OCR. Screen 
 
 ## Stored data and removal
 
-Margin uses memory for live screen images, audio, transcript and translation history. It does not write these to session files during normal use. Other software, such as a screen recorder or conferencing app, may capture visible content. Check sharing settings for both overlays.
+Margin uses memory for live screen images, audio, transcript and translation history. It does not write these to session files during normal use. Other software, such as a screen recorder or conferencing app, may capture visible content. Check sharing settings for both overlays. Preview what others can see in the conferencing app before sharing. For a potential privacy or security defect, [report it privately](../../SECURITY.md).
 
 | Location | What remains after closing Margin |
 | --- | --- |
@@ -33,4 +33,3 @@ For the installed edition, close Margin and select **Settings → Apps → Insta
 2. To forget a saved key, open **Credential Manager → Windows Credentials → Generic Credentials**, check the exact Margin entry and choose **Remove**. To revoke access at the provider, use that provider's account controls. Avoid sharing keys, personal settings or captured content in reports.
 3. Setup leaves models, partial downloads and the local engine profile in `%LOCALAPPDATA%\Margin\LocalModels`. Close Margin and remove this folder to reclaim that space. You will need to download the models again.
 4. Manage separately installed Ollama models and runtimes through their own tools. Other applications may depend on them.
-

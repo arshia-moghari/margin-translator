@@ -1,9 +1,18 @@
 .gitattributes
+.github/ISSUE_TEMPLATE/bug_report.yml
+.github/ISSUE_TEMPLATE/config.yml
+.github/ISSUE_TEMPLATE/feature_request.yml
+.github/pull_request_template.md
 .github/workflows/margin-windows.yml
 .gitignore
+CHANGELOG.md
+CONTRIBUTING.md
 Directory.Build.props
+docs/GUIDE.md
+docs/images/screen-demo.png
 docs/images/screen.png
 docs/images/settings.png
+docs/images/voice-demo.png
 docs/images/voice.png
 docs/release/1.10.1.md
 docs/release/INSTALLER.md
@@ -36,6 +45,7 @@ packaging/licenses/zlib-1.2.11.txt
 packaging/NOTICE.txt
 packaging/ollama-license.txt
 README.md
+SECURITY.md
 src/Capture/Capture.csproj
 src/Capture/CaptureInterop.cs
 src/Capture/LocalOcr.cs
