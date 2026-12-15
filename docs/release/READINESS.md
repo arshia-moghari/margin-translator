@@ -19,6 +19,7 @@ Repeat the following checks with the candidate version and record the results se
 
 ## Rebuild and inspect locally
 
+- [ ] Follow the [component review](COMPONENT-REVIEW.md#repeat-for-a-new-release) and check the [signing boundary](SIGNING.md#artifact-boundary). Verify numeric and textual product versions independently.
 - [ ] Start with a clean copy of reviewed inputs. Follow [Build and verification](../../README.md#build-and-verification). The portable entry point is `src/Classic/Classic.csproj`. Keep historical MSIX scripts, certificates and previous exports out of this build.
 - [ ] Use PowerShell 7 x64, the .NET 10 SDK selected by `global.json`, NuGet packages and a verified x64 Visual C++ redistributable source. Run `pwsh -NoProfile -File tools/build/Publish-Portable.ps1`. The script can locate an installed Visual Studio redistributable or cached Microsoft runtime. Supply `-VcRuntimeDir` for a specific redistributable directory and `-Dotnet` for a specific SDK executable. Use `-Offline` only with the required packages cached. Preserve previous outputs and use a fresh working copy for a repeat build.
 - [ ] Inspect `dist/Margin-1.10.1-Portable-Clean-win-x64.zip` and compare its SHA-256 with the adjacent `.zip.sha256` file. Record tool versions, dependency graph, file inventory, hashes and runtime provenance. Compare a second build's contents and investigate differences.

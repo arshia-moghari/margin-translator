@@ -115,8 +115,10 @@ Choose the Setup EXE. The source archives on GitHub are for developers. The [use
 
 Build on Windows 11 x64 with PowerShell 7 and the .NET 10 SDK. Read the [build and test instructions](CONTRIBUTING.md#build-and-test), [installer guide](docs/release/INSTALLER.md) and [release checklist](docs/release/READINESS.md).
 
-[Changelog](CHANGELOG.md) · [Report a bug](https://github.com/arshia-moghari/margin-translator/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/arshia-moghari/margin-translator/issues/new?template=feature_request.yml) · [Report a vulnerability privately](SECURITY.md)
+[Accessibility](ACCESSIBILITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/arshia-moghari/margin-translator/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/arshia-moghari/margin-translator/issues/new?template=feature_request.yml) · [Report a vulnerability privately](SECURITY.md)
 
 ## License
 
 Margin's original code is available under the [MIT license](LICENSE). Third-party software, OCR data and the adapted glossary have [separate terms](docs/release/LICENSES.md). This software is based in part on the work of the Independent JPEG Group.
+
+[Software bill of materials for 1.10.1](docs/release/Margin-1.10.1.cdx.xml) · [Component review](docs/release/COMPONENT-REVIEW.md)

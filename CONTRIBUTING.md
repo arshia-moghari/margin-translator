@@ -2,6 +2,8 @@
 
 Margin translates screen text and captions playback audio on Windows 11 x64. Start with the [user guide](docs/GUIDE.md) to see how each session works.
 
+Please follow the [code of conduct](CODE_OF_CONDUCT.md). The [accessibility guide](ACCESSIBILITY.md) describes the keyboard controls and how to report barriers.
+
 ## Report a problem or suggest a change
 
 - Search [open issues](https://github.com/arshia-moghari/margin-translator/issues) first. Use the [bug form](https://github.com/arshia-moghari/margin-translator/issues/new?template=bug_report.yml) for reproducible problems or the [feature form](https://github.com/arshia-moghari/margin-translator/issues/new?template=feature_request.yml) to describe a use case.
@@ -29,6 +31,10 @@ pwsh -NoProfile -File tools/build/Publish-Installer.ps1
 ```
 
 Use a clean checkout and a verified Visual C++ x64 redistributable source for the default portable build. Setup also needs Inno Setup 7 and the pinned Ollama runtime. The [installer guide](docs/release/INSTALLER.md) covers the system runtime alternative. Pull requests run checks without signing or publishing software.
+
+## Dependency updates
+
+[Dependabot](.github/dependabot.yml) checks the NuGet projects with direct package references and the GitHub Actions workflow weekly. Add the relevant directory when a new project takes a direct dependency. Review each proposed change, including upstream licenses, pinned action commits and the Windows test result. Check manually pinned downloads, the .NET runtime, native OCR components and local engine separately. Refresh the [component inventory](docs/release/COMPONENT-REVIEW.md) for each release.
 
 ## Submit a pull request
 

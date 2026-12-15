@@ -1,0 +1,683 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.6" version="1" serialNumber="urn:uuid:4c4bf156-b60b-4279-aaef-49cbaa8487a3">
+  <metadata>
+    <component type="application" bom-ref="setup">
+      <name>Margin Setup</name>
+      <version>1.10.1</version>
+      <description>Unsigned Windows x64 installer. Component licenses apply individually. Runtime inventory reconstructed from versioned source and matching build inputs. Excludes user-downloaded translation models and external services.</description>
+      <hashes>
+        <hash alg="SHA-256">b900387b86ba95251dda215f70739188e08907ce7342edc4a293b544bef1f180</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://github.com/arshia-moghari/margin-translator/releases/download/v1.10.1/Margin-1.10.1-Setup-win-x64.exe</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/arshia-moghari/margin-translator/tree/065ce0aea353fbdd35ecc1e7823c5ddb798f5a01</url>
+        </reference>
+        <reference type="license">
+          <url>https://github.com/arshia-moghari/margin-translator/blob/main/docs/release/LICENSES.md</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </metadata>
+  <components>
+    <component type="application" bom-ref="Margin">
+      <name>Margin</name>
+      <version>1.10.1</version>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="runtimepack.Microsoft.NETCore.App.Runtime.win-x64">
+      <name>Microsoft.NETCore.App.Runtime.win-x64</name>
+      <version>10.0.15</version>
+      <hashes>
+        <hash alg="SHA-512">304180911187ac05d8036b7f2e8d260f11fefcee4d2ea8164dc561ef488e6494e9a0e08bfe329f3a00ea6280e2dd6f56727be22f80e1325fb99560bc731b6d4b</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.NETCore.App.Runtime.win-x64@10.0.15</purl>
+    </component>
+    <component type="library" bom-ref="runtimepack.Microsoft.WindowsDesktop.App.Runtime.win-x64">
+      <name>Microsoft.WindowsDesktop.App.Runtime.win-x64</name>
+      <version>10.0.15</version>
+      <hashes>
+        <hash alg="SHA-512">bd4a7efb7cfbd8e36e065cc2a654e18a264776e9d820b187dfb6df2a3cf3586ef99ec96589eabd9badc348691fe9bb9dcc080e5d0f7ffa358179a4b8aa551413</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.WindowsDesktop.App.Runtime.win-x64@10.0.15</purl>
+    </component>
+    <component type="library" bom-ref="runtimepack.Microsoft.Windows.SDK.NET.Ref">
+      <name>Microsoft.Windows.SDK.NET.Ref</name>
+      <version>10.0.19041.57</version>
+      <hashes>
+        <hash alg="SHA-512">4c8f45aae91165215f499e9f2e1d1c8ced17d0e2009f9bd928653f88dcc836ddc865e2bba3d6350e6b69fb1c04bfaf7a5ced5c1cc07b694a938ea977fca63dc6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <name>Microsoft Windows SDK license</name>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Windows.SDK.NET.Ref@10.0.19041.57</purl>
+    </component>
+    <component type="library" bom-ref="Microsoft.Extensions.DependencyInjection.Abstractions">
+      <name>Microsoft.Extensions.DependencyInjection.Abstractions</name>
+      <version>10.0.3</version>
+      <hashes>
+        <hash alg="SHA-512">967cb665df203bc5e60987a77d2ecfae7ba5f126b9e595fe32efdfaf22a8cee02504923fbf38854d8b05355db905194383e8bd6ef53bf9cbfaca3e3a7df13a43</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.3</purl>
+    </component>
+    <component type="library" bom-ref="Microsoft.Extensions.Logging.Abstractions">
+      <name>Microsoft.Extensions.Logging.Abstractions</name>
+      <version>10.0.3</version>
+      <hashes>
+        <hash alg="SHA-512">ba6379580b2e60126121176af1670b985a7d0eb764ca88dd219897d81fbe25c3b4f3932b06a32ac5bbae2fbdcc4ab596d008754d104a222ec8dee4a6fdc3595a</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.3</purl>
+    </component>
+    <component type="library" bom-ref="NAudio.Core">
+      <name>NAudio.Core</name>
+      <version>3.3.0</version>
+      <hashes>
+        <hash alg="SHA-512">16a3d85c8d3842f463b7c663ca8180a81531d049a3582f1f12e0a07d36bf00539af521d39cfab29d41ab902d7f5d68d85bdeecc4351d3351a3fee86b1fdde310</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/NAudio.Core@3.3.0</purl>
+    </component>
+    <component type="library" bom-ref="NAudio.Wasapi">
+      <name>NAudio.Wasapi</name>
+      <version>3.3.0</version>
+      <hashes>
+        <hash alg="SHA-512">77fa3ed3758b979eb6a1ed12059ea701cff6e675c863a0017c13ec3b6b82b5a1ff8da5ee3ceac50d7de8522f80928f014af1618f764114b2297252db7ec1ddb8</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/NAudio.Wasapi@3.3.0</purl>
+    </component>
+    <component type="library" bom-ref="SharpGen.Runtime">
+      <name>SharpGen.Runtime</name>
+      <version>2.4.2-beta</version>
+      <hashes>
+        <hash alg="SHA-512">a5729acb88022ea9b60f4039136a6a7e5c6ba0134eda5b59d0857e8c05429f5478ef42b78fc6c4f58876de58b104eca06366dd231f69d8d6d771485b78533db5</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/SharpGen.Runtime@2.4.2-beta</purl>
+    </component>
+    <component type="library" bom-ref="SharpGen.Runtime.COM">
+      <name>SharpGen.Runtime.COM</name>
+      <version>2.4.2-beta</version>
+      <hashes>
+        <hash alg="SHA-512">17d736c16152ae9860dd7134911f650a8f7fcec864a9ff50db9ffc33ce8ec6f060ff76e8ec23eaa8428699a08b4562562509936ec3a1e6b350c5b1fbcdec1e12</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/SharpGen.Runtime.COM@2.4.2-beta</purl>
+    </component>
+    <component type="library" bom-ref="System.Numerics.Tensors">
+      <name>System.Numerics.Tensors</name>
+      <version>9.0.0</version>
+      <hashes>
+        <hash alg="SHA-512">adace58eeed48082d0fd56fb0685b5451ff120404373c627ab4b1193be0aa4b0476b2dd031925f80af25cb8204ce52656c562508ec6974f6bb0cd05461a62d23</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/System.Numerics.Tensors@9.0.0</purl>
+    </component>
+    <component type="library" bom-ref="TesseractOCR">
+      <name>TesseractOCR</name>
+      <version>5.5.2</version>
+      <hashes>
+        <hash alg="SHA-512">4d2776a2c21da8d957b17df679458166b5198c28eae21c8cebe3797e37ae5fc0873776f8e38ea9bffbeea99af894fd7ee8de7171067fbd208a92f4787fe0c331</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/TesseractOCR@5.5.2</purl>
+    </component>
+    <component type="library" bom-ref="Vortice.Direct3D11">
+      <name>Vortice.Direct3D11</name>
+      <version>3.8.3</version>
+      <hashes>
+        <hash alg="SHA-512">3d5dd581068daebd0b4fe82f577ff3dbae577648cd322124f195c2b8971dc05ac545c9bae38df5a31eef6e7e794026a8426675f330aa87ae77436c515006ce49</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Vortice.Direct3D11@3.8.3</purl>
+    </component>
+    <component type="library" bom-ref="Vortice.DirectX">
+      <name>Vortice.DirectX</name>
+      <version>3.8.3</version>
+      <hashes>
+        <hash alg="SHA-512">7a069056d9194000893638eec80ca018d0387aa17e94928d6d00896e52a97bab489b0ab1358321821a933d0035a2853df0967c7d702df2bd26b8a4c59a2c73ea</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Vortice.DirectX@3.8.3</purl>
+    </component>
+    <component type="library" bom-ref="Vortice.DXGI">
+      <name>Vortice.DXGI</name>
+      <version>3.8.3</version>
+      <hashes>
+        <hash alg="SHA-512">6f0b0a12d1a900c039f5d85b7cb15ea2880f5d845db81313935f542b7cf2a71fdffb0241452746e56a5c09b756e18974933b7250ae248814dcaae0310a57e90b</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Vortice.DXGI@3.8.3</purl>
+    </component>
+    <component type="library" bom-ref="Vortice.Mathematics">
+      <name>Vortice.Mathematics</name>
+      <version>2.1.0</version>
+      <hashes>
+        <hash alg="SHA-512">f8fbce89cd3fee8d46e7e4c965cb92acf93b04c9ecafcc9e91a66b380e8617edba86aa2526e7d651f545b96bc5cc829fc78b49698e5c76eedfb4753df2c25d54</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Vortice.Mathematics@2.1.0</purl>
+    </component>
+    <component type="library" bom-ref="Capture">
+      <name>Capture</name>
+      <version>1.10.1</version>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="Contracts">
+      <name>Contracts</name>
+      <version>1.10.1</version>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="Translation">
+      <name>Translation</name>
+      <version>1.10.1</version>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="Voice">
+      <name>Voice</name>
+      <version>1.10.1</version>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="data" bom-ref="sv-en-glossary">
+      <name>Swedish-English glossary</name>
+      <version>2026-10-01</version>
+      <description>Adapted Wiktionary data embedded in Translation.dll. See the glossary notice.</description>
+      <hashes>
+        <hash alg="SHA-256">929cec537781210d74ef0a6baac6fb22eae18cb131e34a6a727201debc30a425</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>CC-BY-SA-4.0</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="tesseract">
+      <name>Tesseract</name>
+      <version>5.5.0</version>
+      <description>Native OCR engine from TesseractOCR.</description>
+      <hashes>
+        <hash alg="SHA-256">e9903623e901f2d754eb49eea4dbff229f599a8817055a3e3f1c292216670ca9</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="leptonica">
+      <name>Leptonica</name>
+      <version>1.85.0</version>
+      <description>Native OCR image library.</description>
+      <hashes>
+        <hash alg="SHA-256">64bb1d584bce83db5e5c3625f1857e4bc12993625699cabd0a9b8b76e393bd01</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <name>Leptonica license</name>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="giflib">
+      <name>GIFLIB</name>
+      <version>5.2.1</version>
+      <description>Image codec.</description>
+      <licenses>
+        <license>
+          <name>GIFLIB license</name>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="libjpeg-turbo">
+      <name>libjpeg-turbo</name>
+      <version>2.0.6</version>
+      <description>Image codec.</description>
+      <licenses>
+        <license>
+          <name>IJG, BSD and zlib terms</name>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="libpng">
+      <name>libpng</name>
+      <version>1.6.37</version>
+      <description>Image codec.</description>
+      <licenses>
+        <license>
+          <id>Libpng</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="libtiff">
+      <name>libtiff</name>
+      <version>4.3.0</version>
+      <description>Image codec.</description>
+      <licenses>
+        <license>
+          <name>libtiff license</name>
+        </license>
+      </licenses>
+    </component>
+    <component type="library" bom-ref="zlib">
+      <name>zlib</name>
+      <version>1.2.11</version>
+      <description>Compression library.</description>
+      <licenses>
+        <license>
+          <id>Zlib</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="framework" bom-ref="inno">
+      <name>Inno Setup</name>
+      <version>7.1.1</version>
+      <description>Setup runtime. The compiler is a build tool and is not included.</description>
+      <licenses>
+        <license>
+          <name>Inno Setup license</name>
+        </license>
+      </licenses>
+    </component>
+    <component type="machine-learning-model" bom-ref="eng">
+      <name>tessdata_fast/eng</name>
+      <version>87416418657359cb625c412a48b6e1d6d41c29bd</version>
+      <description>OCR language data.</description>
+      <hashes>
+        <hash alg="SHA-256">7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="machine-learning-model" bom-ref="swe">
+      <name>tessdata_fast/swe</name>
+      <version>87416418657359cb625c412a48b6e1d6d41c29bd</version>
+      <description>OCR language data.</description>
+      <hashes>
+        <hash alg="SHA-256">f7304988d41f833efebcc2d529df54b1903ecebbc3da1faabd19a0fddd4fe586</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+    </component>
+    <component type="application" bom-ref="ollama">
+      <name>Ollama</name>
+      <version>0.34.3</version>
+      <description>Bundled local engine. The file inventory and third-party notices describe the shipped subset.</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://github.com/ollama/ollama/releases/tag/v0.34.3</url>
+        </reference>
+        <reference type="other">
+          <url>https://github.com/arshia-moghari/margin-translator/blob/v1.10.1/packaging/installer/engine-0.34.3.csv</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-base.dll">
+      <name>LocalEngine/lib/ollama/ggml-base.dll</name>
+      <hashes>
+        <hash alg="SHA-256">323095706b0b18fb2411f044c02e765174b6d6f650f54deaa4e7d7f0b2aeaa4b</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-alderlake.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-alderlake.dll</name>
+      <hashes>
+        <hash alg="SHA-256">9fe4a9594257ee757fe75867956230884e2dd105abe8cfd9d3affa39cff14038</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-cannonlake.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-cannonlake.dll</name>
+      <hashes>
+        <hash alg="SHA-256">a8b758b3ac9076fe698abfdaf98295a143e65c2369144df9fc7081102cc85a90</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-cascadelake.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-cascadelake.dll</name>
+      <hashes>
+        <hash alg="SHA-256">fccdfc14a8bed665b1b1c495aa7c4363b64b3d13523bae02d439b6cc63d74649</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-cooperlake.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-cooperlake.dll</name>
+      <hashes>
+        <hash alg="SHA-256">84b5c8145b1169eac0111aa0229494091df49a68855820e37d86f22e93eceda4</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-haswell.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-haswell.dll</name>
+      <hashes>
+        <hash alg="SHA-256">5827db8fd5aa447cad8d7d304463f71a3ee1ba46354c50567ad2ae4e3fd82384</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-icelake.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-icelake.dll</name>
+      <hashes>
+        <hash alg="SHA-256">fd06792f4c00fb0ef50e65e2f6669f548116673dac67a9592300ab8ba637b407</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-ivybridge.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-ivybridge.dll</name>
+      <hashes>
+        <hash alg="SHA-256">c0d1dbebb7fb90d461c903b436085223c1f555f0d088e852eca9500b1b48a3b5</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-piledriver.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-piledriver.dll</name>
+      <hashes>
+        <hash alg="SHA-256">5804898892c4e6e61049a21764a40efd594613bd0c50b28d6f9f1a605a2c23f1</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-sandybridge.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-sandybridge.dll</name>
+      <hashes>
+        <hash alg="SHA-256">db41377940fbfae07b12591df7935d5a98613e80b6a354543e3778346de122c8</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-sapphirerapids.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-sapphirerapids.dll</name>
+      <hashes>
+        <hash alg="SHA-256">9f26e6de3979615cb87ac7a3f7637d809e5b3f99a588f1da03b1e21dc0460a0e</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-skylakex.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-skylakex.dll</name>
+      <hashes>
+        <hash alg="SHA-256">662a3eb382fbca4bad694bbc4d18deac3fef716e583e5b49c6efeffd5de6f2c9</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-sse42.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-sse42.dll</name>
+      <hashes>
+        <hash alg="SHA-256">a52852a743bb7704399ed3d55c5d5fffb2b2198f2b157c55173a9048b3079e63</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-x64.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-x64.dll</name>
+      <hashes>
+        <hash alg="SHA-256">2645330aa97ec31f84dab0733ea457efb96a2931b35a9c09cc01216a13a5d6dd</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-cpu-zen4.dll">
+      <name>LocalEngine/lib/ollama/ggml-cpu-zen4.dll</name>
+      <hashes>
+        <hash alg="SHA-256">dc89ce46f33d78a7e912e15b75b09cc2482b1b292d8ce1488b0561649e0f23e7</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml.dll">
+      <name>LocalEngine/lib/ollama/ggml.dll</name>
+      <hashes>
+        <hash alg="SHA-256">6490be3b0cf90521a116ff7effff6a05491db3e21a0352e7fe56c876ffba593e</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libc++.dll">
+      <name>LocalEngine/lib/ollama/libc++.dll</name>
+      <hashes>
+        <hash alg="SHA-256">278927a4b645507a6e146097bd1b7ece06821bfbdbe9e8c6577343984aa7127e</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libllama-common.dll">
+      <name>LocalEngine/lib/ollama/libllama-common.dll</name>
+      <hashes>
+        <hash alg="SHA-256">7326cfe428cda64fcd7e9c2cf5f4e436e4f95d2606b4849fe1a9c9873970d4ab</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libllama-quantize-impl.dll">
+      <name>LocalEngine/lib/ollama/libllama-quantize-impl.dll</name>
+      <hashes>
+        <hash alg="SHA-256">e598f72e3023f018ab6d59e364efc765cf7efda4f88058db6c0df72654f015b4</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libllama-server-impl.dll">
+      <name>LocalEngine/lib/ollama/libllama-server-impl.dll</name>
+      <hashes>
+        <hash alg="SHA-256">8d7dbfae5a3732887884ba80b4bf80862d38e1596f35ed2d5089c0698005f9cc</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libllama.dll">
+      <name>LocalEngine/lib/ollama/libllama.dll</name>
+      <hashes>
+        <hash alg="SHA-256">5cccda412ed25ba14c97cc53140a04cdd0386098a6a3c5b1163e092ce9c9cc2c</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libmtmd.dll">
+      <name>LocalEngine/lib/ollama/libmtmd.dll</name>
+      <hashes>
+        <hash alg="SHA-256">b64e973894e5f3b12dfb8fb820970889b5386257d2083deb8d3aaf676054f33d</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libomp.dll">
+      <name>LocalEngine/lib/ollama/libomp.dll</name>
+      <hashes>
+        <hash alg="SHA-256">74c32c5e49c1d8014b76be8531eace5dbeb5188d58f991d368f220f1e02879b3</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libunwind.dll">
+      <name>LocalEngine/lib/ollama/libunwind.dll</name>
+      <hashes>
+        <hash alg="SHA-256">40cb8e6ea4d54188fcbe979c5c5bb87eb6b953dea64ee5d19d78973e5cd51e4b</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-libwinpthread-1.dll">
+      <name>LocalEngine/lib/ollama/libwinpthread-1.dll</name>
+      <hashes>
+        <hash alg="SHA-256">8646790d91d63117ae78416e5dfe5bec06844296eef84168d1f9eeb3f35ca5ef</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-llama-server.exe">
+      <name>LocalEngine/lib/ollama/llama-server.exe</name>
+      <hashes>
+        <hash alg="SHA-256">7bb26e2c665d602e2959f75040dc1ee4380d0751f19a212d7efe14fbb39065c3</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ggml-vulkan.dll">
+      <name>LocalEngine/lib/ollama/vulkan/ggml-vulkan.dll</name>
+      <hashes>
+        <hash alg="SHA-256">f991b0cd130b3a9f3fd6c7474603352a0f7a63ab63ed723b6046634778c44e5a</hash>
+      </hashes>
+    </component>
+    <component type="file" bom-ref="ollama-ollama.exe">
+      <name>LocalEngine/ollama.exe</name>
+      <hashes>
+        <hash alg="SHA-256">f282bab3cb8ece9f1843811c08e54fec449557efadc49ee0f9af07f1b93407fc</hash>
+      </hashes>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="setup">
+      <dependency ref="Margin" />
+      <dependency ref="inno" />
+      <dependency ref="ollama" />
+    </dependency>
+    <dependency ref="Margin">
+      <dependency ref="Capture" />
+      <dependency ref="Translation" />
+      <dependency ref="Voice" />
+      <dependency ref="runtimepack.Microsoft.NETCore.App.Runtime.win-x64" />
+      <dependency ref="runtimepack.Microsoft.WindowsDesktop.App.Runtime.win-x64" />
+      <dependency ref="runtimepack.Microsoft.Windows.SDK.NET.Ref" />
+    </dependency>
+    <dependency ref="runtimepack.Microsoft.NETCore.App.Runtime.win-x64" />
+    <dependency ref="runtimepack.Microsoft.WindowsDesktop.App.Runtime.win-x64" />
+    <dependency ref="runtimepack.Microsoft.Windows.SDK.NET.Ref" />
+    <dependency ref="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <dependency ref="Microsoft.Extensions.Logging.Abstractions">
+      <dependency ref="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    </dependency>
+    <dependency ref="NAudio.Core">
+      <dependency ref="System.Numerics.Tensors" />
+    </dependency>
+    <dependency ref="NAudio.Wasapi">
+      <dependency ref="NAudio.Core" />
+    </dependency>
+    <dependency ref="SharpGen.Runtime" />
+    <dependency ref="SharpGen.Runtime.COM">
+      <dependency ref="SharpGen.Runtime" />
+    </dependency>
+    <dependency ref="System.Numerics.Tensors" />
+    <dependency ref="TesseractOCR">
+      <dependency ref="Microsoft.Extensions.Logging.Abstractions" />
+      <dependency ref="tesseract" />
+    </dependency>
+    <dependency ref="Vortice.Direct3D11">
+      <dependency ref="SharpGen.Runtime" />
+      <dependency ref="Vortice.DXGI" />
+    </dependency>
+    <dependency ref="Vortice.DirectX">
+      <dependency ref="SharpGen.Runtime" />
+      <dependency ref="SharpGen.Runtime.COM" />
+      <dependency ref="Vortice.Mathematics" />
+    </dependency>
+    <dependency ref="Vortice.DXGI">
+      <dependency ref="SharpGen.Runtime" />
+      <dependency ref="Vortice.DirectX" />
+    </dependency>
+    <dependency ref="Vortice.Mathematics" />
+    <dependency ref="Capture">
+      <dependency ref="Contracts" />
+      <dependency ref="TesseractOCR" />
+      <dependency ref="Vortice.Direct3D11" />
+      <dependency ref="eng" />
+      <dependency ref="swe" />
+    </dependency>
+    <dependency ref="Contracts" />
+    <dependency ref="Translation">
+      <dependency ref="Contracts" />
+      <dependency ref="sv-en-glossary" />
+    </dependency>
+    <dependency ref="Voice">
+      <dependency ref="NAudio.Wasapi" />
+    </dependency>
+    <dependency ref="tesseract">
+      <dependency ref="leptonica" />
+    </dependency>
+    <dependency ref="leptonica">
+      <dependency ref="giflib" />
+      <dependency ref="libjpeg-turbo" />
+      <dependency ref="libpng" />
+      <dependency ref="libtiff" />
+      <dependency ref="zlib" />
+    </dependency>
+    <dependency ref="ollama">
+      <dependency ref="ollama-ggml-base.dll" />
+      <dependency ref="ollama-ggml-cpu-alderlake.dll" />
+      <dependency ref="ollama-ggml-cpu-cannonlake.dll" />
+      <dependency ref="ollama-ggml-cpu-cascadelake.dll" />
+      <dependency ref="ollama-ggml-cpu-cooperlake.dll" />
+      <dependency ref="ollama-ggml-cpu-haswell.dll" />
+      <dependency ref="ollama-ggml-cpu-icelake.dll" />
+      <dependency ref="ollama-ggml-cpu-ivybridge.dll" />
+      <dependency ref="ollama-ggml-cpu-piledriver.dll" />
+      <dependency ref="ollama-ggml-cpu-sandybridge.dll" />
+      <dependency ref="ollama-ggml-cpu-sapphirerapids.dll" />
+      <dependency ref="ollama-ggml-cpu-skylakex.dll" />
+      <dependency ref="ollama-ggml-cpu-sse42.dll" />
+      <dependency ref="ollama-ggml-cpu-x64.dll" />
+      <dependency ref="ollama-ggml-cpu-zen4.dll" />
+      <dependency ref="ollama-ggml.dll" />
+      <dependency ref="ollama-libc++.dll" />
+      <dependency ref="ollama-libllama-common.dll" />
+      <dependency ref="ollama-libllama-quantize-impl.dll" />
+      <dependency ref="ollama-libllama-server-impl.dll" />
+      <dependency ref="ollama-libllama.dll" />
+      <dependency ref="ollama-libmtmd.dll" />
+      <dependency ref="ollama-libomp.dll" />
+      <dependency ref="ollama-libunwind.dll" />
+      <dependency ref="ollama-libwinpthread-1.dll" />
+      <dependency ref="ollama-llama-server.exe" />
+      <dependency ref="ollama-ggml-vulkan.dll" />
+      <dependency ref="ollama-ollama.exe" />
+    </dependency>
+  </dependencies>
+</bom>

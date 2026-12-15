@@ -2,6 +2,8 @@
 
 Copyright (c) 2026 Arshia Moghari. The [MIT license](../../LICENSE) covers Margin's original code. Preserve the copyright and permission notice in redistributed copies. External dependencies and data retain their own licenses. The installer places the project license and third-party notices under `Licenses`, `Lexicon` and `Models`.
 
+[CycloneDX software bill of materials](Margin-1.10.1.cdx.xml) · [Distribution review and outstanding questions](COMPONENT-REVIEW.md)
+
 ## What ships in 1.10.1
 
 The inventory comes from the resolved win-x64 dependency graph, NuGet manifests, package licenses and the matching x64 OCR tools. Review the same inputs again when changing versions.
