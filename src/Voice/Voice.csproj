@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
-    <PackageReference Include="NAudio.Wasapi" Version="3.3.0" />
+    <PackageReference Include="NAudio.Wasapi" Version="3.4.0" />
     <None Update="Licenses/NAudio.txt" CopyToOutputDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="Margin.EndToEnd" />
   </ItemGroup>
